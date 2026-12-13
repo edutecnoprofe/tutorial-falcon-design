@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorial 4. Un dibujo en el llavero: vectorizar una imagen · Diseña para el láser</title>
+<meta name="description" content="Convertimos un dibujo PNG en un trayecto con Vectorizar mapa de bits, borramos la imagen original y lo pintamos de negro para grabarlo.">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header class="cabecera">
+<p class="serie"><a href="../index.html">Diseña para el láser</a> · Tutorial 4</p>
+<h1>Un dibujo en el llavero: vectorizar una imagen</h1>
+<p class="entrada">Convertimos un dibujo PNG en un trayecto con Vectorizar mapa de bits, borramos la imagen original y lo pintamos de negro para grabarlo.</p>
+</header>
+<main>
+
+<p class="aviso">El vídeo de este tutorial está en preparación.</p>
+<section class="caja"><h2>Objetivo</h2><p>Al terminar tu llavero tendrá un <b>dibujo vectorial en negro</b> en la capa GRABAR y <b>ninguna imagen</b> (foto) dentro del archivo.</p><p class="partimos"><b>Partimos de:</b> El llavero del tutorial 3 y un dibujo sencillo (puedes usar <a href="../recursos/huella.png">huella.png</a>).</p></section>
+<section><h2>Conceptos clave</h2><div class="conceptos"><div class="concepto"><code>Mapa de bits</code><p>Una imagen hecha de <b>píxeles</b> (PNG, JPG). El láser la grabaría como foto, punto a punto: lento y poco nítido.</p></div><div class="concepto"><code>Vectorizar</code><p><b>Trayecto → Vectorizar mapa de bits</b> (<kbd>Mayús</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd>) dibuja líneas siguiendo las manchas oscuras de la imagen.</p></div><div class="concepto"><code>Umbral</code><p>Decide qué gris pasa a negro. Más alto = más negro; más bajo = más blanco.</p></div></div></section>
+<section><h2>Paso a paso</h2><section class="paso" id="paso-1">
+<h3><span class="paso-n">1</span>Pega el dibujo en GRABAR</h3>
+<p>Elige un dibujo <b>en blanco y negro, con formas grandes</b>. Selecciona la capa <b>GRABAR</b>, pégalo (<kbd>Ctrl</kbd>+<kbd>V</kbd>) o arrástralo al lienzo. La barra de abajo dice <b>Imagen</b>.</p>
+<figure><a href="img/01_imagen.jpg" target="_blank"><img src="img/01_imagen.jpg" alt="Pega el dibujo en GRABAR" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>El dibujo</li><li><span class="num">2</span>«Imagen»</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-2">
+<h3><span class="paso-n">2</span>Abre Vectorizar</h3>
+<p>Con la imagen seleccionada: <b>Trayecto → Vectorizar mapa de bits</b>.</p>
+<figure><a href="img/02_menu_vectorizar.jpg" target="_blank"><img src="img/02_menu_vectorizar.jpg" alt="Abre Vectorizar" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Vectorizar mapa de bits</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-3">
+<h3><span class="paso-n">3</span>Ajusta y aplica</h3>
+<p>Deja <b>Pasada simple</b> y <b>Corte de luminosidad</b>. Mueve el <b>Umbral</b> si la vista previa pierde partes o tiene manchas. Pulsa <b>Aplicar</b>.</p>
+<figure><a href="img/03_dialogo.jpg" target="_blank"><img src="img/03_dialogo.jpg" alt="Ajusta y aplica" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Corte de luminosidad</li><li><span class="num">2</span>Umbral</li><li><span class="num">3</span>Aplicar</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-4">
+<h3><span class="paso-n">4</span>Mira el panel de capas</h3>
+<p>Aparece un <b>trayecto</b> nuevo encima de la imagen. La barra dice <b>Trayecto</b>.</p>
+<figure><a href="img/04_vector.jpg" target="_blank"><img src="img/04_vector.jpg" alt="Mira el panel de capas" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Nuevo trayecto</li><li><span class="num">2</span>La imagen sigue debajo</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-5">
+<h3><span class="paso-n">5</span>Borra la imagen original</h3>
+<p>Haz clic en la fila <b>image</b> del panel y pulsa <kbd>Supr</kbd>. Si se queda, el láser también intentará grabarla.</p>
+<figure><a href="img/05_imagen_original.jpg" target="_blank"><img src="img/05_imagen_original.jpg" alt="Borra la imagen original" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Selecciona y Supr</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-6">
+<h3><span class="paso-n">6</span>Pinta, mide y coloca</h3>
+<p>Selecciona el trayecto: <b>Relleno</b> <code>000000ff</code>, <b>trazo</b> X. Activa el <b>candado</b>, cambia el ancho (aquí 11 mm) y colócalo dentro del llavero, lejos del borde rojo.</p>
+<figure><a href="img/06_huella_negra.jpg" target="_blank"><img src="img/06_huella_negra.jpg" alt="Pinta, mide y coloca" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Negro, sin trazo</li><li><span class="num">2</span>Candado + ancho</li><li><span class="num">3</span>Dentro del llavero</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-7">
+<h3><span class="paso-n">7</span>Comprueba y guarda</h3>
+<p>CORTAR: contorno y agujero. GRABAR: nombre y dibujo. Guarda con <kbd>Ctrl</kbd>+<kbd>S</kbd>.</p>
+<figure><a href="img/07_final.jpg" target="_blank"><img src="img/07_final.jpg" alt="Comprueba y guarda" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Cada cosa en su capa</li></ol></figcaption></figure>
+</section></section>
+<section class="caja"><h2>Resumen</h2><ul><li>Dibujos sencillos, en blanco y negro.</li><li><b>Trayecto → Vectorizar mapa de bits → Aplicar</b>.</li><li><b>Borra la imagen original</b>.</li><li>Pinta el trayecto de negro y ajústalo con el candado.</li></ul></section>
+<section><h2>Si algo falla</h2><ul class="errores"><li><b>La vista previa sale toda negra o vacía.</b> Mueve el <b>Umbral</b>. Si la imagen tiene fondo de color, prueba otra con fondo blanco.</li><li><b>Sale un rectángulo negro alrededor del dibujo.</b> La imagen tenía fondo oscuro o transparente. Marca <b>Invertir imagen</b> o usa una con fondo blanco.</li><li><b>En Falcon aparece una capa de imagen o tarda muchísimo.</b> No borraste la imagen original. Bórrala y guarda otra vez.</li><li><b>El dibujo tiene cientos de manchitas.</b> Sube <b>Motas</b> en el panel o usa un dibujo más sencillo. También: <b>Trayecto → Simplificar</b> (<kbd>Ctrl</kbd>+<kbd>L</kbd>).</li></ul></section>
+<nav class="navegacion"><a href="../03-texto-a-trayecto/index.html">← El nombre: texto convertido en trayecto</a><a href="../05-comprobar-y-guardar/index.html">Comprueba y guarda tu SVG →</a></nav>
+</main>
+<footer class="pie"><p>Diseña para el láser · Tecnología 3º ESO · <a href="../index.html">Todos los tutoriales</a></p></footer>
+</body>
+</html>

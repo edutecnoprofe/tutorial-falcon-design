@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorial 1. La plantilla de clase y el código de colores · Diseña para el láser</title>
+<meta name="description" content="Abrimos la plantilla de clase en Inkscape y dibujamos una forma de cada tipo: corte en rojo, grabado en negro y marcado en azul, cada una en su capa.">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header class="cabecera">
+<p class="serie"><a href="../index.html">Diseña para el láser</a> · Tutorial 1</p>
+<h1>La plantilla de clase y el código de colores</h1>
+<p class="entrada">Abrimos la plantilla de clase en Inkscape y dibujamos una forma de cada tipo: corte en rojo, grabado en negro y marcado en azul, cada una en su capa.</p>
+</header>
+<main>
+
+<div class="video"><video controls preload="metadata" poster="poster.jpg" src="video.mp4"></video></div>
+<section class="caja"><h2>Objetivo</h2><p>Al terminar sabrás qué significa cada color para el láser y tendrás un rectángulo <b>rojo</b> (cortar), una estrella <b>negra</b> (grabar) y una línea <b>azul</b> (marcar), cada uno en su capa.</p><p class="partimos"><b>Partimos de:</b> La plantilla de clase <code>plantilla_alumno.svg</code> abierta en Inkscape.</p></section>
+<section><h2>Conceptos clave</h2><div class="conceptos"><div class="concepto"><code>Rojo · cortar</code><p>El láser <b>atraviesa</b> la madera siguiendo la línea. Solo contorno: <b>sin relleno</b>. Código RGBA <code>ff0000ff</code>.</p></div><div class="concepto"><code>Negro · grabar</code><p>El láser <b>quema toda la superficie</b> pintada. Relleno negro y <b>sin trazo</b>. Código RGBA <code>000000ff</code>.</p></div><div class="concepto"><code>Azul · marcar</code><p>El láser dibuja una <b>línea fina</b> sobre la madera sin atravesarla. Trazo azul y <b>sin relleno</b>. Código RGBA <code>0000ffff</code>.</p></div><div class="concepto"><code>Capa</code><p>Carpeta dentro del dibujo. La plantilla trae una por color: dibuja cada cosa en la capa de su color.</p></div></div></section>
+<section><h2>Paso a paso</h2><section class="paso" id="paso-1">
+<h3><span class="paso-n">1</span>Abre la plantilla</h3>
+<p>Abre <code>plantilla_alumno.svg</code> con Inkscape. La hoja blanca es tu trozo de madera: <b>200 × 200 mm</b>. Las reglas miden en milímetros y cada cuadrito de la cuadrícula mide 5 mm. Abre el panel <b>Capas y objetos</b> (<kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>L</kbd>): hay tres capas, CORTAR, GRABAR y MARCAR.</p>
+<figure><a href="img/01_plantilla.jpg" target="_blank"><img src="img/01_plantilla.jpg" alt="Abre la plantilla" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>La hoja: 200 × 200 mm</li><li><span class="num">2</span>Capa CORTAR (rojo)</li><li><span class="num">3</span>Capa GRABAR (negro)</li><li><span class="num">4</span>Capa MARCAR (azul)</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-2">
+<h3><span class="paso-n">2</span>Dibuja el contorno en la capa CORTAR</h3>
+<p>Haz clic en la capa <b>CORTAR</b>. Elige la herramienta <b>Rectángulo</b> y arrastra sobre la hoja. Sale relleno de negro: lo arreglamos en el paso siguiente.</p>
+<figure><a href="img/03_rectangulo.jpg" target="_blank"><img src="img/03_rectangulo.jpg" alt="Dibuja el contorno en la capa CORTAR" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Herramienta Rectángulo</li><li><span class="num">2</span>El rectángulo</li><li><span class="num">3</span>Está dentro de CORTAR</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-3">
+<h3><span class="paso-n">3</span>Ponle el color del corte</h3>
+<p>Abre <b>Relleno y borde</b> (<kbd>Ctrl</kbd>+<kbd>Mayús</kbd>+<kbd>F</kbd>). En <b>Relleno</b>, pulsa la <b>X</b> (sin relleno). En <b>Color de trazo</b>, pulsa <b>Color plano</b> y escribe en la casilla <b>RGBA</b> <code>ff0000ff</code>.</p>
+<figure><a href="img/04_trazo_rojo.jpg" target="_blank"><img src="img/04_trazo_rojo.jpg" alt="Ponle el color del corte" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Color de trazo</li><li><span class="num">2</span>Color plano</li><li><span class="num">3</span>RGBA: ff0000ff</li><li><span class="num">4</span>Relleno: ninguno · Trazo: rojo</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-4">
+<h3><span class="paso-n">4</span>Dibuja algo para grabar</h3>
+<p>Haz clic en la capa <b>GRABAR</b> y dibuja, por ejemplo, una estrella (herramienta <b>Estrella y polígono</b>). En Relleno y borde: <b>Relleno</b> → Color plano → <code>000000ff</code>; <b>Color de trazo</b> → <b>X</b>.</p>
+<figure><a href="img/05_estrella_negra.jpg" target="_blank"><img src="img/05_estrella_negra.jpg" alt="Dibuja algo para grabar" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Relleno negro</li><li><span class="num">2</span>Sin trazo</li><li><span class="num">3</span>Relleno: negro · Trazo: ninguno</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-5">
+<h3><span class="paso-n">5</span>Comprueba la capa</h3>
+<p>En el panel <b>Capas y objetos</b>, la estrella aparece dentro de <b>GRABAR</b>. Si estuviera en otra capa, arrástrala a la suya.</p>
+<figure><a href="img/06_capa_grabar.jpg" target="_blank"><img src="img/06_capa_grabar.jpg" alt="Comprueba la capa" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>La estrella, dentro de GRABAR</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-6">
+<h3><span class="paso-n">6</span>Traza una línea para marcar</h3>
+<p>Haz clic en la capa <b>MARCAR</b> y elige la herramienta <b>Pluma</b>. Haz clic donde empieza la línea y doble clic donde termina. En Relleno y borde: <b>Relleno</b> → <b>X</b>; <b>Color de trazo</b> → Color plano → <code>0000ffff</code>.</p>
+<figure><a href="img/07_linea_azul.jpg" target="_blank"><img src="img/07_linea_azul.jpg" alt="Traza una línea para marcar" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Herramienta Pluma</li><li><span class="num">2</span>Línea azul</li><li><span class="num">3</span>RGBA: 0000ffff</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-7">
+<h3><span class="paso-n">7</span>Revisa con la barra de estado</h3>
+<p>Selecciona cada forma (herramienta <b>Selector</b>) y mira la barra de abajo: dice en qué capa está y qué relleno y trazo tiene. Guarda con <kbd>Ctrl</kbd>+<kbd>S</kbd>.</p>
+<figure><a href="img/08_barra_estado.jpg" target="_blank"><img src="img/08_barra_estado.jpg" alt="Revisa con la barra de estado" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>«en capa GRABAR»</li><li><span class="num">2</span>Relleno y trazo de lo seleccionado</li><li><span class="num">3</span>Rojo, negro y azul</li></ol></figcaption></figure>
+</section></section>
+<section class="caja"><h2>Resumen</h2><ul><li>El láser obedece a los <b>colores</b>: rojo corta, negro graba, azul marca.</li><li>Los colores se ponen con la casilla <b>RGBA</b> (<code>ff0000ff</code>, <code>000000ff</code>, <code>0000ffff</code>).</li><li>Cada cosa en su <b>capa</b>: CORTAR, GRABAR, MARCAR.</li><li>La barra de estado dice en qué capa estás.</li></ul></section>
+<section><h2>Si algo falla</h2><ul class="errores"><li><b>El láser no corta mi contorno.</b> El rojo no es exacto (otro tono de rojo es otro color para el láser) o la forma tiene relleno. Usa <code>ff0000ff</code> y la X en Relleno.</li><li><b>Mi dibujo está en la capa equivocada.</b> Arrástralo en el panel Capas y objetos a su capa, o selecciónalo y usa <b>Capa → Mover selección a la capa…</b></li><li><b>No veo la línea azul.</b> Tiene relleno y no tiene trazo. Relleno → X; Color de trazo → <code>0000ffff</code>.</li></ul></section>
+<nav class="navegacion"><a href="../00-seguridad/index.html">← Seguridad con el láser del taller</a><a href="../02-formas-en-mm/index.html">Formas con medidas exactas: el contorno del llavero →</a></nav>
+</main>
+<footer class="pie"><p>Diseña para el láser · Tecnología 3º ESO · <a href="../index.html">Todos los tutoriales</a></p></footer>
+</body>
+</html>

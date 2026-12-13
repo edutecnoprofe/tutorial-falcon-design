@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorial 2. Formas con medidas exactas: el contorno del llavero · Diseña para el láser</title>
+<meta name="description" content="Dibujamos un rectángulo y un círculo con medidas exactas en milímetros, los unimos en un solo contorno y añadimos el agujero para la anilla.">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header class="cabecera">
+<p class="serie"><a href="../index.html">Diseña para el láser</a> · Tutorial 2</p>
+<h1>Formas con medidas exactas: el contorno del llavero</h1>
+<p class="entrada">Dibujamos un rectángulo y un círculo con medidas exactas en milímetros, los unimos en un solo contorno y añadimos el agujero para la anilla.</p>
+</header>
+<main>
+
+<p class="aviso">El vídeo de este tutorial está en preparación.</p>
+<section class="caja"><h2>Objetivo</h2><p>Al terminar tendrás el <b>contorno de un llavero</b> (60 mm de cuerpo con un extremo redondo) y un <b>agujero de 6 mm</b>, los dos en rojo en la capa CORTAR.</p><p class="partimos"><b>Partimos de:</b> Una copia de <code>plantilla_alumno.svg</code> abierta en Inkscape.</p></section>
+<section><h2>Conceptos clave</h2><div class="conceptos"><div class="concepto"><code>W y H</code><p><b>Anchura</b> y <b>altura</b> del objeto, en milímetros. Se escriben en la barra de arriba.</p></div><div class="concepto"><code>X e Y</code><p><b>Posición</b> de la esquina superior izquierda del objeto, en milímetros.</p></div><div class="concepto"><code>Rx y Ry</code><p>Radio de las <b>esquinas redondeadas</b> de un rectángulo.</p></div><div class="concepto"><code>Trayecto → Unión</code><p>Funde varias formas seleccionadas en <b>un solo contorno</b> (<kbd>Ctrl</kbd>+<kbd>+</kbd>).</p></div></div></section>
+<section><h2>Paso a paso</h2><section class="paso" id="paso-1">
+<h3><span class="paso-n">1</span>Dibuja un rectángulo en CORTAR</h3>
+<p>Haz clic en la capa <b>CORTAR</b>, elige la herramienta <b>Rectángulo</b> y arrastra. El tamaño a ojo da igual: lo ajustamos ahora.</p>
+<figure><a href="img/01_rectangulo.jpg" target="_blank"><img src="img/01_rectangulo.jpg" alt="Dibuja un rectángulo en CORTAR" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Herramienta Rectángulo</li><li><span class="num">2</span>El rectángulo</li><li><span class="num">3</span>Dentro de CORTAR</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-2">
+<h3><span class="paso-n">2</span>Dale 60 × 30 mm</h3>
+<p>En la barra de la herramienta, comprueba que las unidades son <b>mm</b> y escribe <b>W</b> <code>60</code> y <b>H</b> <code>30</code>. Pulsa <kbd>Intro</kbd> tras cada número.</p>
+<figure><a href="img/02_tamano.jpg" target="_blank"><img src="img/02_tamano.jpg" alt="Dale 60 × 30 mm" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>W 60 · H 30</li><li><span class="num">2</span>mm</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-3">
+<h3><span class="paso-n">3</span>Redondea las esquinas</h3>
+<p>Escribe <b>Rx</b> <code>5</code> y <b>Ry</b> <code>5</code>.</p>
+<figure><a href="img/03_esquinas.jpg" target="_blank"><img src="img/03_esquinas.jpg" alt="Redondea las esquinas" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Rx 5 · Ry 5</li><li><span class="num">2</span>Esquinas redondas</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-4">
+<h3><span class="paso-n">4</span>Añade el extremo redondo</h3>
+<p>Herramienta <b>Elipse</b>: dibuja un círculo con <kbd>Ctrl</kbd> pulsado. Pasa al <b>Selector</b> y escribe <b>W</b> <code>30</code>, <b>H</b> <code>30</code>, <b>X</b> <code>45</code>, <b>Y</b> <code>80</code>. Si tu rectángulo está en otro sitio, coloca el centro del círculo en su borde izquierdo.</p>
+<figure><a href="img/04_circulo.jpg" target="_blank"><img src="img/04_circulo.jpg" alt="Añade el extremo redondo" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>X 45 · Y 80 · W 30 · H 30</li><li><span class="num">2</span>Círculo de 30 mm</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-5">
+<h3><span class="paso-n">5</span>Une las dos formas</h3>
+<p>Selecciona las dos (<kbd>Ctrl</kbd>+<kbd>A</kbd> selecciona todo lo de la capa) y elige <b>Trayecto → Unión</b> (<kbd>Ctrl</kbd>+<kbd>+</kbd>).</p>
+<figure><a href="img/05_menu_union.jpg" target="_blank"><img src="img/05_menu_union.jpg" alt="Une las dos formas" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Las dos formas seleccionadas</li><li><span class="num">2</span>Unión</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-6">
+<h3><span class="paso-n">6</span>Un solo contorno, en rojo</h3>
+<p>Ahora es una sola forma. Dale el color de corte como en el tutorial 1: <b>Relleno</b> → X; <b>Color de trazo</b> → <code>ff0000ff</code>.</p>
+<figure><a href="img/06_union.jpg" target="_blank"><img src="img/06_union.jpg" alt="Un solo contorno, en rojo" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Un solo contorno</li><li><span class="num">2</span>Relleno ninguno · trazo rojo</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-7">
+<h3><span class="paso-n">7</span>El agujero para la anilla</h3>
+<p>Dibuja otro círculo y dale <b>W</b> <code>6</code>, <b>H</b> <code>6</code>, <b>X</b> <code>50</code>, <b>Y</b> <code>92</code>, dentro del extremo redondo. También en rojo: el láser lo recorta.</p>
+<figure><a href="img/07_agujero.jpg" target="_blank"><img src="img/07_agujero.jpg" alt="El agujero para la anilla" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Agujero de 6 mm</li><li><span class="num">2</span>X 50 · Y 92 · W 6 · H 6</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-8">
+<h3><span class="paso-n">8</span>El llavero</h3>
+<p>Contorno y agujero en rojo, en la capa <b>CORTAR</b>. Guarda con <kbd>Ctrl</kbd>+<kbd>S</kbd>.</p>
+<figure><a href="img/08_llavero.jpg" target="_blank"><img src="img/08_llavero.jpg" alt="El llavero" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Contorno</li><li><span class="num">2</span>Agujero</li><li><span class="num">3</span>Todo en CORTAR</li></ol></figcaption></figure>
+</section></section>
+<section class="caja"><h2>Resumen</h2><ul><li>Las medidas se escriben en <b>mm</b> en la barra de herramientas (X, Y, W, H).</li><li><b>Unión</b> junta formas en una sola pieza.</li><li>El agujero es otra forma roja dentro del contorno.</li><li>El contorno rojo: <b>sin relleno</b>.</li></ul></section>
+<section><h2>Si algo falla</h2><ul class="errores"><li><b>Escribo 60 y sale 60,265.</b> Inkscape cuenta el grosor del trazo. En <b>Edición → Preferencias → Herramientas</b> elige <b>Caja del contorno geométrica</b>.</li><li><b>Unión no hace nada.</b> Tienes una sola forma seleccionada. Selecciona las dos (clic en una, <kbd>Mayús</kbd>+clic en la otra).</li><li><b>Al cambiar W también cambia H.</b> El <b>candado</b> entre W y H está cerrado: ábrelo para cambiarlos por separado.</li></ul></section>
+<nav class="navegacion"><a href="../01-plantilla-y-colores/index.html">← La plantilla de clase y el código de colores</a><a href="../03-texto-a-trayecto/index.html">El nombre: texto convertido en trayecto →</a></nav>
+</main>
+<footer class="pie"><p>Diseña para el láser · Tecnología 3º ESO · <a href="../index.html">Todos los tutoriales</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorial 3. El nombre: texto convertido en trayecto · Diseña para el láser</title>
+<meta name="description" content="Escribimos un nombre en la capa GRABAR, lo ponemos en negrita y negro, y lo convertimos en trayecto para que se vea igual en el ordenador del láser.">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header class="cabecera">
+<p class="serie"><a href="../index.html">Diseña para el láser</a> · Tutorial 3</p>
+<h1>El nombre: texto convertido en trayecto</h1>
+<p class="entrada">Escribimos un nombre en la capa GRABAR, lo ponemos en negrita y negro, y lo convertimos en trayecto para que se vea igual en el ordenador del láser.</p>
+</header>
+<main>
+
+<p class="aviso">El vídeo de este tutorial está en preparación.</p>
+<section class="caja"><h2>Objetivo</h2><p>Al terminar tu llavero tendrá un <b>nombre en negro</b> en la capa GRABAR, convertido en <b>trayecto</b> (ya no depende de la fuente).</p><p class="partimos"><b>Partimos de:</b> El llavero del tutorial 2 (<code>llavero_final.svg</code>).</p></section>
+<section><h2>Conceptos clave</h2><div class="conceptos"><div class="concepto"><code>Fuente</code><p>El tipo de letra. Si el ordenador del láser no la tiene, el texto <b>cambia o desaparece</b>.</p></div><div class="concepto"><code>Objeto a trayecto</code><p>Convierte las letras en <b>dibujo</b> (curvas). Se ven igual en cualquier ordenador (<kbd>Mayús</kbd>+<kbd>Ctrl</kbd>+<kbd>C</kbd>).</p></div><div class="concepto"><code>Barra de estado</code><p>Dice <b>Texto</b> antes de convertir y <b>Trayecto</b> después: así compruebas que lo has hecho.</p></div></div></section>
+<section><h2>Paso a paso</h2><section class="paso" id="paso-1">
+<h3><span class="paso-n">1</span>Escribe en la capa GRABAR</h3>
+<p>Haz clic en la capa <b>GRABAR</b>. Elige la herramienta <b>Texto</b> (<kbd>T</kbd>), haz clic dentro del llavero y escribe tu nombre.</p>
+<figure><a href="img/01_texto.jpg" target="_blank"><img src="img/01_texto.jpg" alt="Escribe en la capa GRABAR" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Capa GRABAR</li><li><span class="num">2</span>Herramienta Texto</li><li><span class="num">3</span>El texto</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-2">
+<h3><span class="paso-n">2</span>Letra gruesa y grande</h3>
+<p>Selecciona todas las letras (<kbd>Ctrl</kbd>+<kbd>A</kbd>). En la barra de arriba pon el estilo en <b>Bold</b> (negrita) y sube el <b>tamaño</b> hasta que llene el llavero. Las letras gruesas se graban mejor.</p>
+<figure><a href="img/02_fuente.jpg" target="_blank"><img src="img/02_fuente.jpg" alt="Letra gruesa y grande" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Bold</li><li><span class="num">2</span>Tamaño</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-3">
+<h3><span class="paso-n">3</span>Color de grabar</h3>
+<p>Con el <b>Selector</b>: <b>Relleno</b> → <code>000000ff</code>; <b>Color de trazo</b> → X. La barra de abajo aún dice <b>Texto</b>.</p>
+<figure><a href="img/03_texto_negro.jpg" target="_blank"><img src="img/03_texto_negro.jpg" alt="Color de grabar" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Relleno negro</li><li><span class="num">2</span>Todavía «Texto»</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-4">
+<h3><span class="paso-n">4</span>Convierte en trayecto</h3>
+<p>Con el texto seleccionado: <b>Trayecto → Objeto a trayecto</b> (<kbd>Mayús</kbd>+<kbd>Ctrl</kbd>+<kbd>C</kbd>).</p>
+<figure><a href="img/04_objeto_a_trayecto.jpg" target="_blank"><img src="img/04_objeto_a_trayecto.jpg" alt="Convierte en trayecto" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Objeto a trayecto</li></ol></figcaption></figure>
+</section><section class="paso" id="paso-5">
+<h3><span class="paso-n">5</span>Comprueba</h3>
+<p>La barra dice <b>Trayecto</b> con muchos nodos. Revisa el relleno: si pone <i>No definido</i>, vuelve a ponerle <code>000000ff</code>. Guarda con <kbd>Ctrl</kbd>+<kbd>S</kbd>.</p>
+<figure><a href="img/05_trayecto.jpg" target="_blank"><img src="img/05_trayecto.jpg" alt="Comprueba" loading="lazy"></a><figcaption><ol class="marcas"><li><span class="num">1</span>Ahora «Trayecto»</li><li><span class="num">2</span>Relleno negro</li></ol></figcaption></figure>
+</section></section>
+<section class="caja"><h2>Resumen</h2><ul><li>El nombre va en la capa <b>GRABAR</b>, en negro y sin trazo.</li><li>Letra gruesa (Bold) y grande.</li><li><b>Trayecto → Objeto a trayecto</b> antes de guardar: la barra pasa de «Texto» a «Trayecto».</li></ul></section>
+<section><h2>Si algo falla</h2><ul class="errores"><li><b>Quiero cambiar una letra y la herramienta Texto no me deja.</b> Ya es un trayecto. Deshaz (<kbd>Ctrl</kbd>+<kbd>Z</kbd>) o borra y escribe de nuevo. Por eso se convierte al final.</li><li><b>En el ordenador del láser sale otra letra.</b> No lo convertiste a trayecto. Haz <b>Objeto a trayecto</b> y guarda otra vez.</li><li><b>Las letras se juntan al grabar.</b> Letra demasiado fina o pequeña: usa <b>Bold</b> y al menos unos 8 mm de alto.</li></ul></section>
+<nav class="navegacion"><a href="../02-formas-en-mm/index.html">← Formas con medidas exactas: el contorno del llavero</a><a href="../04-vectorizar-imagen/index.html">Un dibujo en el llavero: vectorizar una imagen →</a></nav>
+</main>
+<footer class="pie"><p>Diseña para el láser · Tecnología 3º ESO · <a href="../index.html">Todos los tutoriales</a></p></footer>
+</body>
+</html>
